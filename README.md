@@ -1,4 +1,4 @@
-# Nakiri Electricity Cloudflare
+# ECUST Electricity Cloudflare
 
 这是一个基于 React 和 Cloudflare Workers 的全栈电量监测系统模板。<br>
 特点：单体架构 (Monolith)，零成本，自动爬虫，美观图表。
@@ -7,7 +7,7 @@
 
 ### 🚀 快速开始
 点击即可一键部署到Cloudflare上（需要Cloudflare账户）<br>  
-[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Polaris-Leo/Nakiri-Electricity-Cloudflare)<br>  
+[![Deploy to Cloudflare Workers](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/ECUSTCIC-CodeHub/ECUST-Electricity-Cloudflare)<br>  
 #### **项目名称** 和 **数据库名称** 可以自定义，其余选项保持默认即可。<br>
 **你需要修改3个环境变量，替换成你自己的信息** （格式内容参考模板和示例）
 #### 参考模板：
@@ -40,7 +40,7 @@ ROOM_ID = 101
 ```
 ![配置面板](assets/Cloudflare-Init.png)
 
-## Nakiri Electricity 是一个现代化、高颜值的宿舍电量监控面板。
+## ECUST Electricity 是一个现代化、高颜值的宿舍电量监控面板。
 
 它可以帮助你实时追踪特定房间的电力消耗情况，提供详细的图表分析、充值记录检测以及剩余可用天数估算。
 
